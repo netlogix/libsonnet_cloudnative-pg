@@ -1,2 +1,5 @@
-# libsonnet_cloudnative-pg
-cloudnative-pg jsonnet library
+# cloudnative-pg Jsonnet library
+
+This library is generated with [`k8s`](https://github.com/netlogix/k8s-gen).
+
+[Docs](https://gh.netlogix.de/libsonnet_cloudnative-pg)
